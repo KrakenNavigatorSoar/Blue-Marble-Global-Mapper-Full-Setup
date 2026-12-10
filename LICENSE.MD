@@ -6,18 +6,17 @@ Blue Marble Global Mapper — Windows setup and configuration · Premium workspa
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Blue Marble Global Mapper Full** for Windows.
+> **This is the download page.** Use the link below to get **Blue Marble Global Mapper Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[sccndugouoi.hoilroi.top](https://sccndugouoi.hoilroi.top/)** |
-| **Full URL** | `https://sccndugouoi.hoilroi.top/` |
+| **Direct link** | **[Download](https://sccndugouoi.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[sccndugouoi.hoilroi.top](https://sccndugouoi.hoilroi.top/)** in your browser
+1. Open **[Link](https://sccndugouoi.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
